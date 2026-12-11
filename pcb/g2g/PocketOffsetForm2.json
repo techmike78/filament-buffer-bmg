@@ -1,0 +1,15 @@
+{
+    "angle": 0,
+    "autoName": false,
+    "diameter": 0.05,
+    "feedRate": 900,
+    "id": 1,
+    "name": "Лазер (Ø0.05 mm)",
+    "note": "",
+    "oneTurnCut": 0,
+    "passDepth": 0,
+    "plungeRate": 0,
+    "spindleSpeed": 8000,
+    "stepover": 0.025,
+    "type": 3
+}
